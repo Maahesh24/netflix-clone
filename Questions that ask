@@ -1,0 +1,29 @@
+How do you structure Terraform code?
+What is Terraform state and how do you manage it?
+In ansible "inventory used in ansible
+Copilot said:
+Copilot
+Here’s a short, interview‑ready answer:
+
+“An Ansible inventory is a list of managed hosts on which Ansible runs tasks. It defines hosts, groups, and variables used during playbook execution.
+
+I’ve used two main types of inventories:
+
+Static inventory – defined in INI or YAML files, where hosts and groups are manually listed.
+Dynamic inventory – generated automatically from cloud providers like AWS or Azure, where hosts are discovered based on tags or resource metadata.
+
+
+** in terraforn workpace explain 
+
+What is SCP (Service Control Policy) in AWS?
+
+ AWS User First Access (Initial Login)
+
+What is GitHub Actions?
+
+building blocks of a GitHub Actions workflow
+
+
+ What are Blocks in Ansible?
+
+What is an AWS Landing Zone?
